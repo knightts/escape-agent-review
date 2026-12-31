@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="white-space:pre" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"><rect width="1920" height="1080" fill="#FFFFFF"/>
+<text font-size="38" font-weight="700" fill="#1A1A1A"><tspan x="40" y="74.3">용어집 · 문서 용어</tspan></text>
+<text font-size="19" font-weight="700" fill="#1A1A1A"><tspan x="40" y="128.15">컴포넌트 · 영역 이름</tspan></text>
+<rect x="40" y="144" width="920" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="500" y="168.25">쓰는 말</tspan></text>
+<rect x="960" y="144" width="920" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1420" y="168.25">쓰지 않는 말</tspan></text>
+<rect x="40" y="182" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="205.75">버튼(Button)</tspan></text>
+<rect x="960" y="182" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="205.75">단추</tspan></text>
+<rect x="40" y="219" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="242.75">헤더(Header)</tspan></text>
+<rect x="960" y="219" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="242.75">머리 영역</tspan></text>
+<rect x="40" y="256" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="279.75">사이드바(Sidebar)</tspan></text>
+<rect x="960" y="256" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="279.75">옆 메뉴</tspan></text>
+<rect x="40" y="293" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="316.75">모달(Modal)</tspan></text>
+<rect x="960" y="293" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="316.75">떠 있는 창</tspan></text>
+<rect x="40" y="330" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="353.75">드롭다운(Dropdown)</tspan></text>
+<rect x="960" y="330" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="353.75">내림 메뉴, 고르기 상자</tspan></text>
+<rect x="40" y="367" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="390.75">토스트(Toast)</tspan></text>
+<rect x="960" y="367" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="390.75">알림 줄</tspan></text>
+<rect x="40" y="404" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="427.75">입력칸(Input)</tspan></text>
+<rect x="960" y="404" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="427.75">글자 칸</tspan></text>
+<rect x="40" y="441" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="464.75">체크박스(Checkbox)</tspan></text>
+<rect x="960" y="441" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="464.75">표시 칸</tspan></text>
+<rect x="40" y="478" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="501.75">필터(Filter)</tspan></text>
+<rect x="960" y="478" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="501.75">거르기, 거르다</tspan></text>
+</svg>

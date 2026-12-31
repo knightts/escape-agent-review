@@ -1,0 +1,37 @@
+{
+  "$comment": "확인한 스킬 버전: 20",
+  "product": "product-planning 스킬",
+  "root": "../..",
+  "docs": {
+    "deck": "deck.json",
+    "out": "."
+  },
+  "screenId": {
+    "pattern": "^SCR-\\d{2}-\\d{3}$",
+    "groups": {
+      "01": "기획서 검토",
+      "02": "Figma"
+    }
+  },
+  "shell": {
+    "logo": "product-planning 스킬"
+  },
+  "source": {
+    "ui": [
+      ".agents/skills/product-planning"
+    ],
+    "uiExtensions": [
+      ".cjs",
+      ".js",
+      ".html"
+    ]
+  },
+  "check": {
+    "bannedWords": [],
+    "otherProducts": []
+  },
+  "figma": {
+    "pluginName": "product-planning 스킬 화면설계서 가져오기",
+    "pageName": "product-planning 스킬 화면설계서"
+  }
+}

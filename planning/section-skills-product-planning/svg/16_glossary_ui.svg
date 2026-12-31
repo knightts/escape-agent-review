@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="white-space:pre" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"><rect width="1920" height="1080" fill="#FFFFFF"/>
+<text font-size="38" font-weight="700" fill="#1A1A1A"><tspan x="40" y="74.3">용어집 · 화면 용어</tspan></text>
+<text font-size="19" font-weight="700" fill="#1A1A1A"><tspan x="40" y="128.15">구분해서 쓰는 말</tspan></text>
+<rect x="40" y="144" width="500" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="290" y="168.25">용어</tspan></text>
+<rect x="540" y="144" width="1340" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1210" y="168.25">뜻</tspan></text>
+<rect x="40" y="182" width="500" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="205.75">정본</tspan></text>
+<rect x="540" y="182" width="1340" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="550" y="205.75">고칠 때 기준이 되는 원본. 이 스킬에서는 deck.json</tspan></text>
+<rect x="40" y="219" width="500" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="242.75">빌드</tspan></text>
+<rect x="540" y="219" width="1340" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="550" y="242.75">deck.json으로 미리보기, 그림, 문서, Figma 플러그인을 만드는 일</tspan></text>
+<rect x="40" y="256" width="500" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="279.75">검사</tspan></text>
+<rect x="540" y="256" width="1340" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="550" y="279.75">빌드한 뒤 틀린 곳을 찾는 일. 결과는 고칠 것, 확인할 것, 검사하지 않은 것으로 나뉨</tspan></text>
+<rect x="40" y="293" width="500" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="316.75">장</tspan></text>
+<rect x="540" y="293" width="1340" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="550" y="316.75">미리보기의 한 쪽이자 Figma의 프레임 하나</tspan></text>
+<rect x="40" y="330" width="500" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="353.75">확인 질문</tspan></text>
+<rect x="540" y="330" width="1340" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="550" y="353.75">아직 정하지 않은 것을 모아 둔 장</tspan></text>
+<rect x="40" y="367" width="500" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="390.75">매뉴얼 보기</tspan></text>
+<rect x="540" y="367" width="1340" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="550" y="390.75">확인 사항과 정책 번호 같은 검토용 정보를 「더보기」에 접어 둔 미리보기</tspan></text>
+<rect x="40" y="404" width="500" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="427.75">검토용 장</tspan></text>
+<rect x="540" y="404" width="1340" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="550" y="427.75">확인 질문, 할 일, 용어집의 원칙 · 문서 용어처럼 검토하는 사람만 보는 장</tspan></text>
+<rect x="40" y="441" width="500" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="464.75">변경 표시</tspan></text>
+<rect x="540" y="441" width="1340" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="550" y="464.75">이전 버전과 달라진 곳에 붙이는 테두리와 버전 번호</tspan></text>
+<rect x="40" y="478" width="500" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="501.75">TODO</tspan></text>
+<rect x="540" y="478" width="1340" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="550" y="501.75">정했지만 아직 개발하지 않은 일</tspan></text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="white-space:pre" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"><rect width="1920" height="1080" fill="#FFFFFF"/>
+<text font-size="38" font-weight="700" fill="#1A1A1A"><tspan x="40" y="74.3">권한 정의</tspan></text>
+<text font-size="14" fill="#6B6B6B" text-anchor="end"><tspan x="1880" y="70.9">O 가능   X 불가   △ 조건부   빗금 해당 없음</tspan></text>
+<rect x="40" y="110" width="200" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="134.25">대분류</tspan></text>
+<rect x="240" y="110" width="220" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="350" y="134.25">중분류</tspan></text>
+<rect x="460" y="110" width="240" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="580" y="134.25">역할</tspan></text>
+<rect x="700" y="110" width="130" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="765" y="134.25">보기</tspan></text>
+<rect x="830" y="110" width="130" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="895" y="134.25">고치기</tspan></text>
+<rect x="960" y="110" width="130" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1025" y="134.25">빌드 · 검사</tspan></text>
+<rect x="1090" y="110" width="130" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1155" y="134.25">Figma 가져오기</tspan></text>
+<rect x="1220" y="110" width="660" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1550" y="134.25">비고</tspan></text>
+<rect x="460" y="148" width="240" height="54" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="581" y="180.25">기획자</tspan></text>
+<rect x="700" y="148" width="130" height="54" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="766" y="180.25">O</tspan></text>
+<rect x="830" y="148" width="130" height="54" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="896" y="180.25">O</tspan></text>
+<rect x="960" y="148" width="130" height="54" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1026" y="180.25">O</tspan></text>
+<rect x="1090" y="148" width="130" height="54" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1156" y="180.25">O</tspan></text>
+<rect x="1220" y="148" width="660" height="54" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="1230" y="169.75">고치기는 deck.json을 고치는 일이다. Figma 가져오기와 커밋은 사람이 한다. 리뷰어는 미리보기로</tspan><tspan x="1230" y="190.75">검토한다. 고객은 Figma로만 보고, 고객의 의견은 사람이 확인해 deck.json에 반영한다.</tspan></text>
+<rect x="460" y="202" width="240" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="581" y="226.25">에이전트</tspan></text>
+<rect x="700" y="202" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="766" y="226.25">O</tspan></text>
+<rect x="830" y="202" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="896" y="226.25">O</tspan></text>
+<rect x="960" y="202" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1026" y="226.25">O</tspan></text>
+<rect x="1090" y="202" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#C62828" text-anchor="middle"><tspan x="1156" y="226.25">X</tspan></text>
+<rect x="1220" y="202" width="660" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="1230" y="226.25"></tspan></text>
+<rect x="460" y="240" width="240" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="581" y="264.25">리뷰어</tspan></text>
+<rect x="700" y="240" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="766" y="264.25">O</tspan></text>
+<rect x="830" y="240" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#C62828" text-anchor="middle"><tspan x="896" y="264.25">X</tspan></text>
+<rect x="960" y="240" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#C62828" text-anchor="middle"><tspan x="1026" y="264.25">X</tspan></text>
+<rect x="1090" y="240" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#C62828" text-anchor="middle"><tspan x="1156" y="264.25">X</tspan></text>
+<rect x="1220" y="240" width="660" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="1230" y="264.25"></tspan></text>
+<rect x="460" y="278" width="240" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="581" y="302.25">고객</tspan></text>
+<rect x="700" y="278" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="766" y="302.25">△</tspan></text>
+<rect x="830" y="278" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#C62828" text-anchor="middle"><tspan x="896" y="302.25">X</tspan></text>
+<rect x="960" y="278" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#C62828" text-anchor="middle"><tspan x="1026" y="302.25">X</tspan></text>
+<rect x="1090" y="278" width="130" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#C62828" text-anchor="middle"><tspan x="1156" y="302.25">X</tspan></text>
+<rect x="1220" y="278" width="660" height="38" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="1230" y="302.25"></tspan></text>
+<rect x="40" y="148" width="200" height="168" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="237.25">기획서</tspan></text>
+<rect x="240" y="148" width="220" height="168" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="350" y="237.25">기획서 전체</tspan></text>
+</svg>

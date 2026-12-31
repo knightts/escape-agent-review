@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="white-space:pre" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"><rect width="1920" height="1080" fill="#FFFFFF"/>
+<text font-size="38" font-weight="700" fill="#1A1A1A"><tspan x="40" y="74.3">용어집 · 원칙과 문체</tspan></text>
+<text font-size="14" fill="#6B6B6B" text-anchor="end"><tspan x="1880" y="70.9">리뷰 대기</tspan></text>
+<text font-size="19" font-weight="700" fill="#1A1A1A"><tspan x="40" y="128.15">기준</tspan></text>
+<rect x="40" y="144" width="90" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="85" y="168.25">번호</tspan></text>
+<rect x="130" y="144" width="1750" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1005" y="168.25">내용</tspan></text>
+<rect x="40" y="182" width="90" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="86" y="205.75">1</tspan></text>
+<rect x="130" y="182" width="1750" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="140" y="205.75">화면이 있으면 화면 문구를 기준으로 하고, 없으면 이 표에서 먼저 정합니다.</tspan></text>
+<text font-size="19" font-weight="700" fill="#1A1A1A"><tspan x="40" y="275.15">쓰는 원칙</tspan></text>
+<rect x="40" y="291" width="420" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="250" y="315.25">원칙</tspan></text>
+<rect x="460" y="291" width="1420" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1170" y="315.25">내용</tspan></text>
+<rect x="40" y="329" width="420" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="352.75">문체</tspan></text>
+<rect x="460" y="329" width="1420" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="470" y="352.75">한국어 실무 문서 문체로 씁니다. 번역투와 직역 표현을 쓰지 않습니다.</tspan></text>
+<rect x="40" y="366" width="420" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="389.75">화면 문구</tspan></text>
+<rect x="460" y="366" width="1420" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="470" y="389.75">실제 화면과 똑같이 「」 안에 적습니다. 문체를 이유로 바꾸거나 원어를 병기하지 않습니다.</tspan></text>
+<rect x="40" y="403" width="420" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="426.75">컴포넌트·영역 이름</tspan></text>
+<rect x="460" y="403" width="1420" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="470" y="426.75">실무 공용어를 그대로 쓰고, 문서마다 처음 나올 때 원어를 병기합니다. 예: 모달(Modal)</tspan></text>
+<rect x="40" y="440" width="420" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="463.75">이 문서에 없는 용어</tspan></text>
+<rect x="460" y="440" width="1420" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="470" y="463.75">임의로 정하지 않고 「확인 필요」로 남깁니다.</tspan></text>
+<text font-size="19" font-weight="700" fill="#1A1A1A"><tspan x="40" y="533.15">문체 예시</tspan></text>
+<rect x="40" y="549" width="920" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="500" y="573.25">쓰지 않는 표현</tspan></text>
+<rect x="960" y="549" width="920" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1420" y="573.25">쓰는 표현</tspan></text>
+<rect x="40" y="587" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="610.75">안내를 보인다</tspan></text>
+<rect x="960" y="587" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="610.75">안내를 표시한다</tspan></text>
+<rect x="40" y="624" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="647.75">상태로 거른다</tspan></text>
+<rect x="960" y="624" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="647.75">상태로 필터링한다</tspan></text>
+<rect x="40" y="661" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="50" y="684.75">누를 수 없음, 문구 없음</tspan></text>
+<rect x="960" y="661" width="920" height="37" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="970" y="684.75">버튼 비활성화(별도 오류 문구 없음)</tspan></text>
+</svg>

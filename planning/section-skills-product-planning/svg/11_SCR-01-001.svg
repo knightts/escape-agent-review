@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="white-space:pre" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"><rect width="1920" height="1080" fill="#FFFFFF"/>
+<rect x="40" y="40" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="50" y="62.9">화면 이름</tspan></text>
+<rect x="130" y="40" width="430" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="140" y="62.9">미리보기 · 매뉴얼 보기</tspan></text>
+<rect x="560" y="40" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="570" y="62.9">화면 ID</tspan></text>
+<rect x="650" y="40" width="200" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="660" y="62.9">SCR-01-001</tspan></text>
+<rect x="850" y="40" width="80" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="860" y="62.9">작성자</tspan></text>
+<rect x="930" y="40" width="150" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="940" y="62.9">확인 필요</tspan></text>
+<rect x="1080" y="40" width="80" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="1090" y="62.9">날짜</tspan></text>
+<rect x="1160" y="40" width="200" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="1170" y="62.9">2026-12-28</tspan></text>
+<rect x="40" y="76" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="50" y="98.9">메뉴 경로</tspan></text>
+<rect x="130" y="76" width="430" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="140" y="98.9">기획서 검토 &gt; 미리보기</tspan></text>
+<rect x="560" y="76" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="570" y="98.9">주소</tspan></text>
+<rect x="650" y="76" width="350" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="660" y="98.9">planning/&lt;제품&gt;/preview.html</tspan></text>
+<rect x="1000" y="76" width="80" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="1010" y="98.9">권한</tspan></text>
+<rect x="1080" y="76" width="280" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="1090" y="98.9">기획자, 리뷰어</tspan></text>
+<rect x="40" y="112" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="50" y="134.9">목적</tspan></text>
+<rect x="130" y="112" width="1230" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="140" y="134.9">검토용 정보를 접어 두고, 고객에게 보여 줄 내용 위주로 읽는다.</tspan></text>
+<rect x="40" y="160" width="1320" height="884" fill="#E4E4E4" stroke="#4A4A4A" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A"><tspan x="60" y="181.75">매뉴얼 보기 · 검토용 장을 켜고 더보기를 연 상태</tspan></text>
+<rect id="SCR-01-001/매뉴얼 보기/frame/매뉴얼 보기 · 검토용 장을 켜고 더보기를 연 상태" x="60" y="192" width="1280" height="836" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<rect x="60" y="192" width="300" height="836" rx="6" fill="#F3F3F3" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="16" font-weight="700" fill="#1A1A1A"><tspan x="80" y="229.6">목차</tspan></text>
+<rect x="260" y="208" width="80" height="32" rx="4" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A" text-anchor="middle"><tspan x="300" y="228.55">숨기기</tspan></text>
+<rect x="76" y="254" width="268" height="34" fill="none" stroke="#F25F5C" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="94" y="263" width="16" height="16" rx="3" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="118" y="275.9">검토용 장 보기</tspan></text>
+<rect x="76" y="308" width="268" height="156" fill="none" stroke="#F25F5C" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="13" font-weight="700" fill="#6B6B6B"><tspan x="94" y="332.55">검토용 장</tspan></text>
+<rect x="86" y="346" width="248" height="108" rx="6" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="100" y="368.9">08 확인 질문</tspan></text>
+<text font-size="14" fill="#1A1A1A"><tspan x="100" y="404.9">09 용어집 · 쓰는 원칙</tspan></text>
+<text font-size="14" fill="#1A1A1A"><tspan x="100" y="440.9">11 용어집 · 문서 용어</tspan></text>
+<text font-size="13" font-weight="700" fill="#6B6B6B"><tspan x="94" y="496.55">기획서</tspan></text>
+<rect x="86" y="510" width="248" height="216" rx="6" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="100" y="532.9">00 표지</tspan></text>
+<text font-size="14" fill="#1A1A1A"><tspan x="100" y="568.9">01 버전 관리</tspan></text>
+<text font-size="14" fill="#1A1A1A"><tspan x="100" y="604.9">02 메뉴 구조</tspan></text>
+<text font-size="14" fill="#1A1A1A"><tspan x="100" y="640.9">03 화면 목록</tspan></text>
+<text font-size="14" fill="#1A1A1A"><tspan x="100" y="676.9">04 정책 리스트</tspan></text>
+<text font-size="14" fill="#1A1A1A"><tspan x="100" y="712.9">05 SCR-01-001 목록 · 기본</tspan></text>
+<text font-size="18" font-weight="700" fill="#1A1A1A"><tspan x="400" y="234.3">05 SCR-01-001 목록 · 기본</tspan></text>
+<rect x="1200" y="208" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A" text-anchor="middle"><tspan x="1250" y="228.55">더보기</tspan></text>
+<rect x="400" y="262" width="900" height="520" rx="6" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A"><tspan x="418" y="289.75">장 그림</tspan></text>
+<rect x="660" y="332" width="600" height="420" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+<text font-size="18" font-weight="700" fill="#1A1A1A"><tspan x="688" y="371.3">SCR-01-001 목록 · 기본</tspan></text>
+<line x1="1220" y1="358" x2="1234" y2="372" stroke="#4A4A4A" stroke-width="1"/>
+<line x1="1234" y1="358" x2="1220" y2="372" stroke="#4A4A4A" stroke-width="1"/>
+<rect x="1160" y="344" width="80" height="32" rx="4" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A" text-anchor="middle"><tspan x="1200" y="364.55">닫기</tspan></text>
+<text font-size="14" fill="#6B6B6B"><tspan x="690" y="416.9">화면 정보</tspan><tspan x="690" y="436.9">이동</tspan><tspan x="690" y="456.9">확인 사항</tspan><tspan x="690" y="476.9">TODO</tspan><tspan x="690" y="496.9">관련 정책</tspan><tspan x="690" y="516.9">연관 API</tspan><tspan x="690" y="536.9">화면 문서</tspan></text>
+<ellipse id="SCR-01-001/매뉴얼 보기/mark/manual.review-toggle" cx="75" cy="255" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="75" y="259.55">1</tspan></text>
+<ellipse id="SCR-01-001/매뉴얼 보기/mark/manual.review-pages" cx="75" cy="309" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="75" y="313.55">2</tspan></text>
+<ellipse id="SCR-01-001/매뉴얼 보기/mark/manual.more" cx="1199" cy="209" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1199" y="213.55">3</tspan></text>
+<ellipse id="SCR-01-001/매뉴얼 보기/mark/manual.close" cx="1159" cy="345" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1159" y="349.55">4</tspan></text>
+<rect x="1380" y="40" width="500" height="32" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1630" y="60.9">설명</tspan></text>
+<rect id="SCR-01-001/매뉴얼 보기/note/manual.review-toggle" x="1380" y="72" width="34" height="48" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="100.9">1</tspan></text>
+<rect x="1414" y="72" width="112" height="48" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="100.55">검토용 장 보기</tspan></text>
+<rect x="1526" y="72" width="354" height="48" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="91.55">켜면 검토용 장을 표시하고 맨 위로 이동한다. 처음에는 꺼져</tspan><tspan x="1534" y="109.55">있다.</tspan></text>
+<rect id="SCR-01-001/매뉴얼 보기/note/manual.review-pages" x="1380" y="120" width="34" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="157.4">2</tspan></text>
+<rect x="1414" y="120" width="112" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="157.05">검토용 장</tspan></text>
+<rect x="1526" y="120" width="354" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="139.55">확인 질문, 할 일, 용어집의 원칙 · 문서 용어를 표지 앞에</tspan><tspan x="1534" y="157.55">모은다. 장 번호는 바뀌지 않는다.</tspan></text>
+<text font-size="12" fill="#6B6B6B"><tspan x="1534" y="174.7">조건: 검토용 장 보기를 켰을 때</tspan></text>
+<rect id="SCR-01-001/매뉴얼 보기/note/manual.more" x="1380" y="185" width="34" height="83" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="231.4">3</tspan></text>
+<rect x="1414" y="185" width="112" height="83" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="231.05">더보기</tspan></text>
+<rect x="1526" y="185" width="354" height="83" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="204.55">화면 장에서는 화면 정보, 이동, 확인 사항, TODO, 관련</tspan><tspan x="1534" y="222.55">정책, 연관 API, 화면 문서를 모달로 연다. 바뀐 글 옆에는</tspan><tspan x="1534" y="240.55">버전을 붙인다.</tspan></text>
+<text font-size="12" fill="#6B6B6B"><tspan x="1534" y="257.7">조건: 접어 둔 내용이 있는 장</tspan></text>
+<rect id="SCR-01-001/매뉴얼 보기/note/manual.close" x="1380" y="268" width="34" height="30" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="287.9">4</tspan></text>
+<rect x="1414" y="268" width="112" height="30" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="287.55">닫기</tspan></text>
+<rect x="1526" y="268" width="354" height="30" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="287.55">모달을 닫는다.</tspan></text>
+<rect x="1380" y="298" width="500" height="32" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1630" y="318.9">확인 사항</tspan></text>
+<rect x="1380" y="330" width="500" height="102" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1390" y="349.55">· 매뉴얼 보기는 설정(docs.manualPreview)을 켰을 때만 만든다. 그림(svg)과</tspan><tspan x="1390" y="367.55">deck.md에는 모든 내용이 그대로 있다.</tspan><tspan x="1390" y="385.55">· Figma에도 본문만 넣으려면 figma.manualView를 함께 켠다(P-07).</tspan><tspan x="1390" y="403.55">· 아직 개발하지 않은 내용은 본문에서 빼고 「더보기」의 「TODO」에 둔다.</tspan><tspan x="1390" y="421.55">docs.todoPage를 켜면 TODO를 「할 일」 장 하나에 모은다.</tspan></text>
+<rect x="1380" y="432" width="500" height="32" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1630" y="452.9">연관 API</tspan></text>
+<rect x="1380" y="464" width="500" height="30" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1390" y="483.55">없음</tspan></text>
+</svg>

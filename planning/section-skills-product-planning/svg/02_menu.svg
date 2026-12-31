@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="white-space:pre" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"><rect width="1920" height="1080" fill="#FFFFFF"/>
+<text font-size="38" font-weight="700" fill="#1A1A1A"><tspan x="40" y="74.3">메뉴 구조</tspan></text>
+<rect x="810" y="120" width="300" height="52" fill="#1A1A1A"/>
+<text font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="960" y="152.3">product-planning 스킬</tspan></text>
+<line x1="960" y1="172" x2="960" y2="206" stroke="#B8B8B8" stroke-width="1"/>
+<line x1="230" y1="206" x2="1690" y2="206" stroke="#B8B8B8" stroke-width="1"/>
+<line x1="230" y1="206" x2="230" y2="236" stroke="#B8B8B8" stroke-width="1"/>
+<rect x="40" y="236" width="380" height="60" fill="#1A1A1A"/>
+<text font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="230" y="261.3">기획서 검토</tspan></text>
+<text font-size="13" fill="#D0D0D0" text-anchor="middle"><tspan x="230" y="281.55">기획자 · 리뷰어</tspan></text>
+<rect id="menu/SCR-01-001" x="40" y="308" width="380" height="44" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="54" y="335.25">미리보기</tspan></text>
+<text font-size="13" fill="#6B6B6B" text-anchor="end"><tspan x="406" y="334.55">SCR-01-001</tspan></text>
+<line x1="1690" y1="206" x2="1690" y2="236" stroke="#B8B8B8" stroke-width="1"/>
+<rect x="1500" y="236" width="380" height="60" fill="#1A1A1A"/>
+<text font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="1690" y="261.3">Figma</tspan></text>
+<text font-size="13" fill="#D0D0D0" text-anchor="middle"><tspan x="1690" y="281.55">기획자</tspan></text>
+<rect id="menu/SCR-02-001" x="1500" y="308" width="380" height="44" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="1514" y="335.25">Figma 가져오기</tspan></text>
+<text font-size="13" fill="#6B6B6B" text-anchor="end"><tspan x="1866" y="334.55">SCR-02-001</tspan></text>
+</svg>

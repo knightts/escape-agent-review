@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <style>
+      body { margin: 0; padding: 18px; color: #1a1a1a; font: 13px sans-serif; }
+      h1 { margin: 0 0 8px; font-size: 15px; }
+      p { margin: 0 0 14px; color: #555; line-height: 1.5; }
+      input { width: 100%; margin: 0 0 12px; }
+      label.changes { display: flex; gap: 6px; align-items: center; margin: 0 0 12px; }
+      label.changes input { width: auto; margin: 0; }
+      #status { min-height: 34px; line-height: 1.45; overflow-wrap: anywhere; }
+      #status[data-level="error"] { color: #b3261e; }
+      #status[data-level="success"] { color: #176b3a; }
+      #status[data-level="warning"] { color: #805500; }
+    </style>
+  </head>
+  <body>
+    <h1>product-planning 스킬 화면설계서 가져오기</h1>
+    <p>로컬 deck.json을 선택합니다. 결과는 “product-planning 스킬 화면설계서” 페이지에 추가하거나 갱신합니다.</p>
+    <input id="deck" type="file" accept=".json,application/json">
+    <div id="status" role="status">deck.json 파일을 선택해 주세요.</div>
+    <script>
+      const input = document.getElementById('deck')
+      const status = document.getElementById('status')
+      const changes = document.getElementById('changes')
+      const review = document.getElementById('review')
+
+      input.addEventListener('change', () => {
+        const file = input.files && input.files[0]
+        if (!file) return
+        if (!file.name.toLowerCase().endsWith('.json')) {
+          status.dataset.level = 'error'
+          status.textContent = 'JSON 파일을 선택해 주세요.'
+          input.value = ''
+          return
+        }
+
+        const reader = new FileReader()
+        reader.onerror = () => {
+          status.dataset.level = 'error'
+          status.textContent = '파일을 읽지 못했습니다. 다시 선택해 주세요.'
+          input.value = ''
+        }
+        reader.onload = () => {
+          parent.postMessage(
+            {
+              pluginMessage: {
+                type: 'import-deck',
+                contents: String(reader.result || ''),
+                changes: !!(changes && changes.checked),
+                review: !!(review && review.checked),
+              },
+            },
+            '*'
+          )
+          status.dataset.level = ''
+          status.textContent = '검사하고 그리는 중입니다…'
+          input.value = ''
+        }
+        reader.readAsText(file, 'utf-8')
+      })
+
+      window.onmessage = (event) => {
+        const message = event.data && event.data.pluginMessage
+        if (!message || message.type !== 'status') return
+        status.dataset.level = message.level || ''
+        status.textContent = message.message
+      }
+    </script>
+  </body>
+</html>

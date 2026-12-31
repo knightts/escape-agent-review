@@ -1,0 +1,16 @@
+{
+  "name": "product-planning 스킬 화면설계서 가져오기",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ],
+    "reasoning": "사용자가 고른 로컬 deck.json만 읽고 외부 통신을 하지 않습니다."
+  }
+}
