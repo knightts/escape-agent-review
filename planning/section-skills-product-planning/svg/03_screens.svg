@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="white-space:pre" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"><rect width="1920" height="1080" fill="#FFFFFF"/>
+<text font-size="38" font-weight="700" fill="#1A1A1A"><tspan x="40" y="74.3">화면 목록</tspan></text>
+<text font-size="14" fill="#6B6B6B" text-anchor="end"><tspan x="1880" y="70.9">전체 2개</tspan></text>
+<rect x="40" y="110" width="200" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="133.9">대메뉴</tspan></text>
+<rect x="240" y="110" width="170" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="325" y="133.9">화면 ID</tspan></text>
+<rect x="410" y="110" width="300" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="560" y="133.9">화면 이름</tspan></text>
+<rect x="710" y="110" width="480" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="950" y="133.9">설명</tspan></text>
+<rect x="1190" y="110" width="470" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1425" y="133.9">연관 화면</tspan></text>
+<rect x="1660" y="110" width="220" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1770" y="133.9">상태</tspan></text>
+<rect id="screens/SCR-01-001" x="240" y="148" width="170" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A" text-anchor="middle"><tspan x="326" y="167.4">SCR-01-001</tspan></text>
+<rect x="410" y="148" width="300" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="420" y="167.4">미리보기</tspan></text>
+<rect x="710" y="148" width="480" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="720" y="167.4">기획서 전체를 장 단위로 넘겨 보며 검토</tspan></text>
+<rect x="1190" y="148" width="470" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="1200" y="167.4">SCR-02-001</tspan></text>
+<rect x="1660" y="148" width="220" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A" text-anchor="middle"><tspan x="1771" y="167.4">초안</tspan></text>
+<rect x="40" y="148" width="200" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="167.4">기획서 검토</tspan></text>
+<rect id="screens/SCR-02-001" x="240" y="177" width="170" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A" text-anchor="middle"><tspan x="326" y="196.4">SCR-02-001</tspan></text>
+<rect x="410" y="177" width="300" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="420" y="196.4">Figma 가져오기</tspan></text>
+<rect x="710" y="177" width="480" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="720" y="196.4">deck.json을 Figma 프레임으로 가져오기</tspan></text>
+<rect x="1190" y="177" width="470" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="1200" y="196.4">SCR-01-001</tspan></text>
+<rect x="1660" y="177" width="220" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A" text-anchor="middle"><tspan x="1771" y="196.4">초안</tspan></text>
+<rect x="40" y="177" width="200" height="29" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="196.4">Figma</tspan></text>
+</svg>

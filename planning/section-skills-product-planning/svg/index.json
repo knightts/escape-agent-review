@@ -1,0 +1,92 @@
+[
+ {
+  "key": "cover",
+  "name": "표지",
+  "file": "svg/00_cover.svg"
+ },
+ {
+  "key": "history",
+  "name": "버전 관리",
+  "file": "svg/01_history.svg"
+ },
+ {
+  "key": "menu",
+  "name": "메뉴 구조",
+  "file": "svg/02_menu.svg"
+ },
+ {
+  "key": "screens",
+  "name": "화면 목록",
+  "file": "svg/03_screens.svg"
+ },
+ {
+  "key": "flow/FLOW-01",
+  "name": "주요 프로세스 FLOW-01",
+  "file": "svg/04_flow_FLOW-01.svg"
+ },
+ {
+  "key": "flow/FLOW-02",
+  "name": "주요 프로세스 FLOW-02",
+  "file": "svg/05_flow_FLOW-02.svg"
+ },
+ {
+  "key": "flow/FLOW-03",
+  "name": "주요 프로세스 FLOW-03",
+  "file": "svg/06_flow_FLOW-03.svg"
+ },
+ {
+  "key": "policies",
+  "name": "정책 리스트",
+  "file": "svg/07_policies.svg"
+ },
+ {
+  "key": "permissions",
+  "name": "권한 정의",
+  "file": "svg/08_permissions.svg"
+ },
+ {
+  "key": "validations",
+  "name": "필수값 정의",
+  "file": "svg/09_validations.svg"
+ },
+ {
+  "key": "SCR-01-001/기본",
+  "name": "SCR-01-001 미리보기 · 기본",
+  "file": "svg/10_SCR-01-001.svg"
+ },
+ {
+  "key": "SCR-01-001/매뉴얼 보기",
+  "name": "SCR-01-001 미리보기 · 매뉴얼 보기",
+  "file": "svg/11_SCR-01-001.svg"
+ },
+ {
+  "key": "SCR-02-001/기본",
+  "name": "SCR-02-001 Figma 가져오기 · 기본",
+  "file": "svg/12_SCR-02-001.svg"
+ },
+ {
+  "key": "SCR-02-001/상태별 화면",
+  "name": "SCR-02-001 Figma 가져오기 · 상태별 화면",
+  "file": "svg/13_SCR-02-001.svg"
+ },
+ {
+  "key": "questions",
+  "name": "확인 질문",
+  "file": "svg/14_questions.svg"
+ },
+ {
+  "key": "glossary/rules",
+  "name": "용어집 · 원칙과 문체",
+  "file": "svg/15_glossary_rules.svg"
+ },
+ {
+  "key": "glossary/ui",
+  "name": "용어집 · 화면 용어",
+  "file": "svg/16_glossary_ui.svg"
+ },
+ {
+  "key": "glossary/doc",
+  "name": "용어집 · 문서 용어",
+  "file": "svg/17_glossary_doc.svg"
+ }
+]

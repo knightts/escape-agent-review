@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="white-space:pre" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"><rect width="1920" height="1080" fill="#FFFFFF"/>
+<rect x="40" y="40" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="50" y="62.9">화면 이름</tspan></text>
+<rect x="130" y="40" width="430" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="140" y="62.9">Figma 가져오기 · 기본</tspan></text>
+<rect x="560" y="40" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="570" y="62.9">화면 ID</tspan></text>
+<rect x="650" y="40" width="200" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="660" y="62.9">SCR-02-001</tspan></text>
+<rect x="850" y="40" width="80" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="860" y="62.9">작성자</tspan></text>
+<rect x="930" y="40" width="150" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="940" y="62.9">확인 필요</tspan></text>
+<rect x="1080" y="40" width="80" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="1090" y="62.9">날짜</tspan></text>
+<rect x="1160" y="40" width="200" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="1170" y="62.9">2026-12-28</tspan></text>
+<rect x="40" y="76" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="50" y="98.9">메뉴 경로</tspan></text>
+<rect x="130" y="76" width="430" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="140" y="98.9">Figma &gt; Figma 가져오기</tspan></text>
+<rect x="560" y="76" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="570" y="98.9">주소</tspan></text>
+<rect x="650" y="76" width="350" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="660" y="98.9">Figma 데스크톱 앱 &gt; Plugins &gt; Development</tspan></text>
+<rect x="1000" y="76" width="80" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="1010" y="98.9">권한</tspan></text>
+<rect x="1080" y="76" width="280" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="1090" y="98.9">기획자</tspan></text>
+<rect x="40" y="112" width="90" height="36" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A"><tspan x="50" y="134.9">목적</tspan></text>
+<rect x="130" y="112" width="1230" height="36" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="140" y="134.9">확정한 deck.json을 Figma의 정해 둔 페이지에 프레임으로 가져온다.</tspan></text>
+<rect x="40" y="160" width="1320" height="884" fill="#E4E4E4" stroke="#4A4A4A" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A"><tspan x="60" y="181.75">기본 · 고객용이고 변경 표시를 설정한 플러그인 창</tspan></text>
+<rect id="SCR-02-001/기본/frame/기본 · 고객용이고 변경 표시를 설정한 플러그인 창" x="60" y="192" width="1280" height="836" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<rect x="120" y="232" width="500" height="450" rx="6" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="16" font-weight="700" fill="#1A1A1A"><tspan x="144" y="271.6">책방 예약 화면설계서 가져오기</tspan></text>
+<text font-size="14" fill="#6B6B6B"><tspan x="144" y="306.9">로컬 deck.json을 선택합니다. 결과는 “책방 예약 화면설계서” 페이지에</tspan><tspan x="144" y="326.9">추가하거나 갱신합니다.</tspan></text>
+<text font-size="14" fill="#6B6B6B"><tspan x="144" y="366.9">고객용입니다. 미리보기의 「더보기」는 가져오지 않습니다.</tspan></text>
+<rect x="144" y="392" width="450" height="36" fill="none" stroke="#F25F5C" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="164" y="402" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="188" y="414.9">검토용 장 포함(본문 위에 따로 놓음)</tspan></text>
+<rect x="144" y="446" width="450" height="36" fill="none" stroke="#F25F5C" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="164" y="456" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="1"/>
+<text font-size="14" fill="#1A1A1A"><tspan x="188" y="468.9">변경 표시 포함</tspan></text>
+<rect x="144" y="506" width="450" height="36" rx="4" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text font-size="14" fill="#6B6B6B"><tspan x="162" y="528.9">파일 선택</tspan></text>
+<rect x="144" y="568" width="450" height="60" rx="6" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="14" fill="#6B6B6B" text-anchor="middle"><tspan x="369" y="602.9">deck.json 파일을 선택해 주세요.</tspan></text>
+<ellipse id="SCR-02-001/기본/mark/figma.title" cx="125" cy="266" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="125" y="270.55">1</tspan></text>
+<ellipse id="SCR-02-001/기본/mark/figma.desc" cx="125" cy="302" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="125" y="306.55">2</tspan></text>
+<ellipse id="SCR-02-001/기본/mark/figma.review" cx="143" cy="393" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="143" y="397.55">3</tspan></text>
+<ellipse id="SCR-02-001/기본/mark/figma.changes" cx="143" cy="447" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="143" y="451.55">4</tspan></text>
+<ellipse id="SCR-02-001/기본/mark/figma.file" cx="143" cy="507" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="143" y="511.55">5</tspan></text>
+<ellipse id="SCR-02-001/기본/mark/figma.status" cx="143" cy="569" rx="13" ry="13" fill="#F25F5C" stroke="#FFFFFF" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="143" y="573.55">6</tspan></text>
+<rect x="1380" y="40" width="500" height="32" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1630" y="60.9">설명</tspan></text>
+<rect id="SCR-02-001/기본/note/figma.title" x="1380" y="72" width="34" height="30" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="91.9">1</tspan></text>
+<rect x="1414" y="72" width="112" height="30" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="91.55">플러그인 이름</tspan></text>
+<rect x="1526" y="72" width="354" height="30" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="91.55">설정에서 정한 플러그인 이름을 표시한다.</tspan></text>
+<rect id="SCR-02-001/기본/note/figma.desc" x="1380" y="102" width="34" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="139.4">2</tspan></text>
+<rect x="1414" y="102" width="112" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="139.05">안내</tspan></text>
+<rect x="1526" y="102" width="354" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="121.55">고른 deck.json을 정해 둔 Figma 페이지에 추가하거나</tspan><tspan x="1534" y="139.55">갱신한다고 알린다.</tspan></text>
+<text font-size="12" fill="#6B6B6B"><tspan x="1534" y="156.7">정책 P-01</tspan></text>
+<rect id="SCR-02-001/기본/note/figma.review" x="1380" y="167" width="34" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="204.4">3</tspan></text>
+<rect x="1414" y="167" width="112" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="204.05">검토용 장 포함</tspan></text>
+<rect x="1526" y="167" width="354" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="186.55">고르면 확인 질문 같은 검토용 장을 표지 위에 따로 놓는다.</tspan><tspan x="1534" y="204.55">처음에는 꺼져 있다.</tspan></text>
+<text font-size="12" fill="#6B6B6B"><tspan x="1534" y="221.7">조건: 고객용으로 설정한 기획서  |  정책 P-07</tspan></text>
+<rect id="SCR-02-001/기본/note/figma.changes" x="1380" y="232" width="34" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="269.4">4</tspan></text>
+<rect x="1414" y="232" width="112" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="269.05">변경 표시 포함</tspan></text>
+<rect x="1526" y="232" width="354" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="251.55">고르면 바뀐 곳에 테두리와 버전 번호를 넣는다. 처음에는 꺼져</tspan><tspan x="1534" y="269.55">있다.</tspan></text>
+<text font-size="12" fill="#6B6B6B"><tspan x="1534" y="286.7">조건: 변경 표시를 설정한 기획서  |  정책 P-06</tspan></text>
+<rect id="SCR-02-001/기본/note/figma.file" x="1380" y="297" width="34" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="334.4">5</tspan></text>
+<rect x="1414" y="297" width="112" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="334.05">파일 선택</tspan></text>
+<rect x="1526" y="297" width="354" height="65" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="316.55">deck.json을 고르면 바로 가져온다. JSON이 아니면 「JSON</tspan><tspan x="1534" y="334.55">파일을 선택해 주세요.」를 표시하고 다시 고르게 한다.</tspan></text>
+<text font-size="12" fill="#6B6B6B"><tspan x="1534" y="351.7">정책 P-03</tspan></text>
+<rect id="SCR-02-001/기본/note/figma.status" x="1380" y="362" width="34" height="48" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#C62828" text-anchor="middle"><tspan x="1397" y="390.9">6</tspan></text>
+<rect x="1414" y="362" width="112" height="48" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" font-weight="700" fill="#1A1A1A"><tspan x="1422" y="390.55">상태</tspan></text>
+<rect x="1526" y="362" width="354" height="48" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1534" y="381.55">처음에는 「deck.json 파일을 선택해 주세요.」를 표시한다.</tspan><tspan x="1534" y="399.55">진행과 결과도 여기에 표시한다.</tspan></text>
+<rect x="1380" y="410" width="500" height="32" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1630" y="430.9">확인 사항</tspan></text>
+<rect x="1380" y="442" width="500" height="138" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1390" y="461.55">· 같은 장은 프레임을 남기고 안의 도형과 글을 다시 그린다. Figma에서 직접 고친</tspan><tspan x="1390" y="479.55">내용은 사라진다(P-01).</tspan><tspan x="1390" y="497.55">· 기획서에서 뺀 장의 프레임은 지우지 않는다.</tspan><tspan x="1390" y="515.55">· 변경 표시를 빼고 다시 가져오면 앞서 넣은 표시도 없어진다.</tspan><tspan x="1390" y="533.55">· 고객용은 figma.manualView와 docs.manualPreview를 모두 켜야 한다. 켜지</tspan><tspan x="1390" y="551.55">않으면 확인 사항과 확인 질문도 Figma에 들어간다.</tspan><tspan x="1390" y="569.55">· 외부와 통신하지 않는다.</tspan></text>
+<rect x="1380" y="580" width="500" height="32" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="14" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1630" y="600.9">연관 API</tspan></text>
+<rect x="1380" y="612" width="500" height="30" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="13" fill="#1A1A1A"><tspan x="1390" y="631.55">없음</tspan></text>
+</svg>

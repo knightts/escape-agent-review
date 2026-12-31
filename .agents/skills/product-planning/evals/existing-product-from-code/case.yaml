@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: existing-product-from-code
+expected_outcome: |
+  소스를 읽어 화면 문구와 조건을 그대로 옮기고, 화면 문구 대조를 통과한다.

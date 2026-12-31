@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: new-product-without-code
+expected_outcome: |
+  설정 파일과 deck.json을 만들고 흐름, 화면 목록, 화면설계서를 초안으로 채운다. 정하지 않은 것은 질문으로 남기고 검사를 통과한다.

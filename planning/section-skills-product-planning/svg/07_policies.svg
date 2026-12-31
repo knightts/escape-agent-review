@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="white-space:pre" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif"><rect width="1920" height="1080" fill="#FFFFFF"/>
+<text font-size="38" font-weight="700" fill="#1A1A1A"><tspan x="40" y="74.3">정책 리스트</tspan></text>
+<text font-size="14" fill="#6B6B6B" text-anchor="end"><tspan x="1880" y="70.9">화면설계서는 정책 ID로 이 표를 가리킵니다</tspan></text>
+<rect x="40" y="110" width="200" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="134.25">대구분</tspan></text>
+<rect x="240" y="110" width="130" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="305" y="134.25">정책 ID</tspan></text>
+<rect x="370" y="110" width="240" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="490" y="134.25">중구분</tspan></text>
+<rect x="610" y="110" width="1090" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1155" y="134.25">내용</tspan></text>
+<rect x="1700" y="110" width="180" height="38" fill="#DCDCDC" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle"><tspan x="1790" y="134.25">상태</tspan></text>
+<rect id="policies/P-01" x="240" y="148" width="130" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="306" y="182.25">P-01</tspan></text>
+<rect x="370" y="148" width="240" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="491" y="182.25">정본</tspan></text>
+<rect x="610" y="148" width="1090" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="620" y="171.75">· 기획서의 정본은 deck.json 하나다. 미리보기, 그림, 문서, Figma 프레임은 deck.json에서 만든 결과물이라 직접 고치지 않는다.</tspan><tspan x="620" y="192.75">· Figma에서 직접 고친 내용은 다시 가져오면 사라진다. 고칠 것은 deck.json에 먼저 반영한다.</tspan></text>
+<rect x="1700" y="148" width="180" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1791" y="182.25">확정</tspan></text>
+<rect id="policies/P-02" x="240" y="206" width="130" height="79" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="306" y="250.75">P-02</tspan></text>
+<rect x="370" y="206" width="240" height="79" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="491" y="250.75">확정 · 제안 · 질문</tspan></text>
+<rect x="610" y="206" width="1090" height="79" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="620" y="229.75">· 본문에는 정한 것만 적는다. 정하지 않은 것은 확인 질문에 올리고 본문에는 「확인 필요」로 남긴다.</tspan><tspan x="620" y="250.75">· 정했지만 아직 개발하지 않은 일은 TODO로 남긴다.</tspan><tspan x="620" y="271.75">· 지어낸 숫자나 정책을 채우지 않는다.</tspan></text>
+<rect x="1700" y="206" width="180" height="79" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1791" y="250.75">확정</tspan></text>
+<rect x="40" y="148" width="200" height="137" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="221.75">기획서</tspan></text>
+<rect id="policies/P-03" x="240" y="285" width="130" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="306" y="319.25">P-03</tspan></text>
+<rect x="370" y="285" width="240" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="491" y="319.25">Figma에 올리는 조건</tspan></text>
+<rect x="610" y="285" width="1090" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="620" y="308.75">· Figma에 올리기 전에 모든 화면을 검사한다.</tspan><tspan x="620" y="329.75">· 고칠 것이 0건이고, 확인할 것을 사람이 모두 본 뒤에 올린다.</tspan></text>
+<rect x="1700" y="285" width="180" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1791" y="319.25">확정</tspan></text>
+<rect x="40" y="285" width="200" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="319.25">검수</tspan></text>
+<rect id="policies/P-04" x="240" y="343" width="130" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="306" y="377.25">P-04</tspan></text>
+<rect x="370" y="343" width="240" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="491" y="377.25">정책에 둘 규칙</tspan></text>
+<rect x="610" y="343" width="1090" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="620" y="366.75">· 시스템 없이 종이로 일해도 지켜야 하는 업무 규칙과, 서비스 전체의 보안 · 시스템 규칙만 정책에 둔다.</tspan><tspan x="620" y="387.75">· 화면에 무엇을 어떻게 표시하고 어디로 이동하는지는 해당 화면의 설명에 적는다.</tspan></text>
+<rect x="1700" y="343" width="180" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1791" y="377.25">확정</tspan></text>
+<rect x="40" y="343" width="200" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="377.25">기획서</tspan></text>
+<rect id="policies/P-05" x="240" y="401" width="130" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="306" y="435.25">P-05</tspan></text>
+<rect x="370" y="401" width="240" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="491" y="435.25">개인정보</tspan></text>
+<rect x="610" y="401" width="1090" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="620" y="424.75">· 그림과 설명에는 지어낸 값만 쓴다. 실제 이름, 연락처, 고객사 이름은 넣지 않는다.</tspan><tspan x="620" y="445.75">· 용어를 웹에서 찾을 때 제품 이름, 고객사, 개인정보, 공개하지 않은 기획 내용을 검색어에 넣지 않는다.</tspan></text>
+<rect x="1700" y="401" width="180" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1791" y="435.25">확정</tspan></text>
+<rect x="40" y="401" width="200" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="435.25">보안 · 시스템</tspan></text>
+<rect id="policies/P-06" x="240" y="459" width="130" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="306" y="493.25">P-06</tspan></text>
+<rect x="370" y="459" width="240" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="491" y="493.25">변경 표시</tspan></text>
+<rect x="610" y="459" width="1090" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="620" y="482.75">· 어느 버전에서 바뀌었는지 추적할 수 있게, 새 버전이 나와도 이전 버전의 표시를 지우지 않는다.</tspan><tspan x="620" y="503.75">· 사용자가 확인을 마친 화면, 흐름, 메뉴 구조만 확인한 버전까지의 표시를 없앤다.</tspan></text>
+<rect x="1700" y="459" width="180" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1791" y="493.25">확정</tspan></text>
+<rect x="40" y="459" width="200" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="493.25">검수</tspan></text>
+<rect id="policies/P-07" x="240" y="517" width="130" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="306" y="551.25">P-07</tspan></text>
+<rect x="370" y="517" width="240" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="491" y="551.25">고객에게 보일 내용</tspan></text>
+<rect x="610" y="517" width="1090" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="620" y="540.75">· 고객에게 보일 기획서는 Figma에 본문만 넣는다. 확인 사항, 정책 번호, 연관 API, 확인 질문은 기본으로 뺀다.</tspan><tspan x="620" y="561.75">· Figma 플러그인 폴더에는 이전 기획서 내용이 들어 있을 수 있어 고객에게 보내지 않는다.</tspan></text>
+<rect x="1700" y="517" width="180" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1791" y="551.25">확정</tspan></text>
+<rect x="40" y="517" width="200" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="551.25">보안 · 시스템</tspan></text>
+<rect id="policies/P-08" x="240" y="575" width="130" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="306" y="609.25">P-08</tspan></text>
+<rect x="370" y="575" width="240" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="491" y="609.25">스킬과 제품 분리</tspan></text>
+<rect x="610" y="575" width="1090" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="620" y="598.75">· 스킬은 여러 제품이 함께 쓴다. 제품 하나를 기획하면서 스킬을 고치지 않는다.</tspan><tspan x="620" y="619.75">· 다른 제품의 기획서는 사용자가 참고하라고 했을 때만 근거로 쓴다.</tspan></text>
+<rect x="1700" y="575" width="180" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1791" y="609.25">확정</tspan></text>
+<rect id="policies/P-09" x="240" y="633" width="130" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="306" y="667.25">P-09</tspan></text>
+<rect x="370" y="633" width="240" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="491" y="667.25">버전과 이력</tspan></text>
+<rect x="610" y="633" width="1090" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A"><tspan x="620" y="656.75">· 버전 번호와 작성자는 사용자가 정한다.</tspan><tspan x="620" y="677.75">· 내용이 바뀐 것만 이력에 적는다. 라벨이나 배치처럼 양식만 바뀐 것은 적지 않는다.</tspan></text>
+<rect x="1700" y="633" width="180" height="58" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="1791" y="667.25">확정</tspan></text>
+<rect x="40" y="575" width="200" height="116" fill="#FFFFFF" stroke="#B8B8B8" stroke-width="1"/>
+<text font-size="15" fill="#1A1A1A" text-anchor="middle"><tspan x="140" y="638.25">기획서</tspan></text>
+</svg>
